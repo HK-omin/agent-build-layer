@@ -1,5 +1,7 @@
 # Handover: broken-link check for the guides
 
+> The builder's last handover note from [the example](../README.md), a real run. The note names `requirements.md`, which is not in this repository. The example page explains why.
+
 State after rework round 2, the last one. For the cold-reviewer, in a fresh session. Yardstick: `requirements.md` as changed by `decision-1.md`, `decision-2.md` and `decision-3.md`, which narrows R1. Answers to review 2 are in `rework-2.md`; `rework-1.md` is history.
 
 ## What was built
